@@ -1,0 +1,8 @@
+{
+  "name": "小日常-灵儿自律伴侣",
+  "description": "专为灵儿姐定制的极简微习惯打卡、猫咪小窝手办橱窗、荣誉奖状信箱以及1000分挑战许愿树成长大礼系统。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
